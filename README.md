@@ -36,4 +36,3 @@ Bootstrap is a CSS Framework for developing responsive and mobile-first websites
 ## Performance-optimisation
 Different image size and pixels are used to render differently depending on screen size.
 The images for small screens are lighter than the one for desktop.
-
